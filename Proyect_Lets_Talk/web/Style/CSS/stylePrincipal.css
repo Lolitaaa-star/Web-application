@@ -1,0 +1,65 @@
+body {
+  background-color: #ffb6c1;
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 50px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h1, h2 {
+  margin: 50px 0 50px 0;
+  font-size: 3.2rem;
+  color: #000000;
+}
+
+.section {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  max-width: 100%; /* Sin límite estrecho */
+}
+
+.text-welcome {
+  width: 100%;       /* Ocupa todo el espacio libre a la izquierda de la imagen */
+  font-size: 1.55rem;
+  line-height: 1.35; /* Bien compacto en vertical */
+}
+
+.text-welcome p {
+  margin: 0 0 8px 0;
+}
+
+.first-picture {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: 3px solid #333;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  flex-shrink: 0;    /* No se encoge ni empuja mal el texto */
+}
+
+.group-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+button,
+input[type="submit"] {
+  padding: 14px 100px;
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #ff8da1;
+  background-color: #111827;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  background-color: #374151;
+}

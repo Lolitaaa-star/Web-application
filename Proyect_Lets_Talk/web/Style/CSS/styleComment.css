@@ -1,0 +1,111 @@
+body {
+  background-color: #ffb6c1;
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 50px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h1, h2 {
+  margin: 50px 0 50px 0;
+  font-size: 3.2rem;
+  color: #000000;
+}
+
+.section {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  max-width: 100%; /* Sin límite estrecho */
+}
+
+.text-welcome {
+  width: 100%;       /* Ocupa todo el espacio libre a la izquierda de la imagen */
+  font-size: 1.55rem;
+  line-height: 1.35; /* Bien compacto en vertical */
+}
+
+.text-welcome p {
+  margin: 0 0 8px 0;
+}
+
+.group-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.buttons{
+  display: flex;
+  gap: 10px;         /* Espacio entre botones (opcional) */
+  width: 100%;      /* Ocupa todo el ancho disponible */
+}
+
+.buttons button,
+.buttons input[type="submit"] {
+  flex: 1;          /* Cada botón crece para repartirse todo el espacio */
+  padding: 14px 16px; /* Padding cómodo sin forzar 100px laterales */
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #ff8da1;
+  background-color: #111827;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  white-space: nowrap; /* Evita que el texto se parta en dos líneas */
+}
+
+.buttons button:hover,
+.buttons input[type="submit"]:hover {
+  background-color: #374151;
+}
+
+.coments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .coment {
+            aspect-ratio: 1 / 1;
+            border: 2px solid #222;
+            border-radius: 10px;
+            padding: 12px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background: #fff;
+            overflow: hidden;
+        }
+
+        .coment-song {
+            font-weight: bold;
+            font-size: 1rem;
+            margin: 6px 0 2px;
+        }
+
+        .coment-singer {
+            font-size: 0.85rem;
+            color: #555;
+        }
+        
+        .coment-album {
+            font-size: 0.85rem;
+            color: #555;
+        }
+        
+        .coment-user {
+            font-size: 0.85rem;
+            color: #555;
+        }
+        
+        .coment-section {
+            font-size: 0.85rem;
+            color: #555;
+        }
+        

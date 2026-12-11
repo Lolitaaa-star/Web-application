@@ -1,0 +1,67 @@
+/* 1. Apila el título y el formulario en vertical y los centra */
+body {
+  background-color: #ffb6c1; /* Tu fondo rosa */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;    /* Pone "LOGIN!" ARRIBA del formulario */
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+/* 2. Título LOGIN! */
+h1, h2 {
+  margin-bottom: 15px;       /* Espacio justo debajo de LOGIN! */
+  font-size: 2rem;
+  color: #000000;
+}
+
+/* 3. Formulario compacto (sin tanta separación) */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 350px;
+  gap: 8px;                  /* Controla la separación exacta entre elementos */
+}
+
+/* Etiquetas (User name: / Password:) */
+label {
+  font-size: 1rem;
+  color: #1f2937;
+  margin-top: 6px;
+}
+
+/* Cajas de texto */
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* 4. Botón más grande y estilizado */
+button,
+input[type="submit"] {
+  width: 100%;               /* Ocupa todo el ancho de los inputs (pon 60% si lo quieres más corto) */
+  padding: 14px 24px;        /* Lo hace más alto y grande */
+  margin-top: 14px;
+  font-size: 1.15rem;        /* Texto del botón más grande */
+  font-weight: bold;
+  color: #ff8da1;
+  background-color: #111827; /* Color oscuro que contrasta con el rosa */
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+
+button:hover,
+input[type="submit"]:hover {
+  background-color: #374151;
+}
