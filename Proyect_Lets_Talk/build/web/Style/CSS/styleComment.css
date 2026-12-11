@@ -17,13 +17,13 @@ h1, h2 {
   align-items: center;
   gap: 32px;
   width: 100%;
-  max-width: 100%; /* Sin límite estrecho */
+  max-width: 100%; 
 }
 
 .text-welcome {
-  width: 100%;       /* Ocupa todo el espacio libre a la izquierda de la imagen */
+  width: 100%;       
   font-size: 1.55rem;
-  line-height: 1.35; /* Bien compacto en vertical */
+  line-height: 1.35; 
 }
 
 .text-welcome p {
@@ -39,14 +39,14 @@ h1, h2 {
 
 .buttons{
   display: flex;
-  gap: 10px;         /* Espacio entre botones (opcional) */
-  width: 100%;      /* Ocupa todo el ancho disponible */
+  gap: 10px;         
+  width: 100%;      
 }
 
 .buttons button,
 .buttons input[type="submit"] {
-  flex: 1;          /* Cada botón crece para repartirse todo el espacio */
-  padding: 14px 16px; /* Padding cómodo sin forzar 100px laterales */
+  flex: 1;          
+  padding: 14px 16px; 
   font-size: 1.15rem;
   font-weight: bold;
   color: #ff8da1;
@@ -55,7 +55,7 @@ h1, h2 {
   border-radius: 10px;
   cursor: pointer;
   transition: background-color 0.2s, transform 0.1s;
-  white-space: nowrap; /* Evita que el texto se parta en dos líneas */
+  white-space: nowrap; 
 }
 
 .buttons button:hover,

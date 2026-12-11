@@ -17,13 +17,13 @@ h1, h2 {
   align-items: center;
   gap: 32px;
   width: 100%;
-  max-width: 100%; /* Sin límite estrecho */
+  max-width: 100%; 
 }
 
 .text-welcome {
-  width: 100%;       /* Ocupa todo el espacio libre a la izquierda de la imagen */
+  width: 100%;       
   font-size: 1.55rem;
-  line-height: 1.35; /* Bien compacto en vertical */
+  line-height: 1.35; 
 }
 
 .text-welcome p {
@@ -58,14 +58,13 @@ input[type="submit"]:hover {
 
 .songs-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 columnas como en la segunda imagen */
+  grid-template-columns: repeat(3, 1fr); 
   gap: 24px;
   padding: 20px 0;
   width: 100%;
   box-sizing: border-box;
 }
 
-/* En pantallas pequeñas pasa a 1 columna para que no se aplaste */
 @media (max-width: 800px) {
   .songs-grid {
     grid-template-columns: 1fr;
