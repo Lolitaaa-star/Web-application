@@ -3,22 +3,12 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/web/Style/CSS/styleSong.css</file>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/src/java/Controller/RegisterServlet.java</file>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/src/java/DAO/UserDAO.java</file>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/src/java/DAO/SongDAO.java</file>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/web/View/registerPage.jsp</file>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/src/java/EJB/RegisterEJB.java</file>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/src/java/DataBase/ConexionDB.java</file>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/web/View/eraseComment.jsp</file>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/web/View/createComment.jsp</file>
             <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/web/View/commentPart.jsp</file>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/web/View/principalPage.jsp</file>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/web/View/songPage.jsp</file>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/web/Style/CSS/styleComment.css</file>
-            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/src/java/Controller/EraseComentServlet.java</file>
+            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/src/java/Model/Comment.java</file>
             <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/src/java/EJB/CommentEJB.java</file>
+            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/src/java/DataBase/ConexionDB.java</file>
             <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/src/java/DAO/CommentDAO.java</file>
+            <file>file:/C:/Users/lgome/Documents/uni/Programming/Proyecto/Proyect_Lets_Talk/src/java/Controller/CommentServlet.java</file>
         </group>
     </open-files>
 </project-private>

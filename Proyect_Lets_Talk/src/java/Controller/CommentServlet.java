@@ -30,21 +30,53 @@ public class CommentServlet extends HttpServlet{
     
     private CommentEJB comentEJB;
     
+    /**
+     * Consturctor of the class CommentServlet, it creates an object of 
+     * CommentEJB so it can comunicates with the part of the data base
+     */
     public CommentServlet(){
         comentEJB = new CommentEJB();
     }
+    
+    /**
+     * Method for when a user request something with the GET HTTP method,
+     * it directs to the process method
+     * 
+     * @param request
+     * @param response
+     * @throws ServletException
+     * @throws IOException 
+     */
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response) 
            throws ServletException, IOException {
         process(request, response);
     }
 
+    /**
+     * Method for when a user request something with the POST HTTP method,
+     * it directs to the process method
+     * 
+     * @param request
+     * @param response
+     * @throws ServletException
+     * @throws IOException 
+     */
     @Override
     protected void doPost(HttpServletRequest request, HttpServletResponse response) 
            throws ServletException, IOException {
         process(request, response);
     }
     
+    /**
+     * Method to create the response for the user actions, as can be clicking a 
+     * button, and also shows the list of comments of the data base
+     * 
+     * @param request
+     * @param response
+     * @throws ServletException
+     * @throws IOException 
+     */
     public void process(HttpServletRequest request, HttpServletResponse response)
         throws ServletException, IOException {
          //button pressed

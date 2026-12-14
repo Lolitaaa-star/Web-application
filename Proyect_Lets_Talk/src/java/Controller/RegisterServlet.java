@@ -21,17 +21,43 @@ import java.io.IOException;
 public class RegisterServlet extends HttpServlet{
     
     private RegisterEJB registerEJB;
+    
+    /**
+     * Consturctor of the class RegisterServlet, it creates an object of 
+     * RegisterEJB so it can comunicates with the part of the data base
+     * 
+     * @throws ServletException
+     */
     @Override
     public void init() throws ServletException{
         this.registerEJB = new RegisterEJB();
     }
     
+    /**
+     * Method for when a user request something with the GET HTTP method,
+     * it directs to the process method
+     * 
+     * @param request
+     * @param response
+     * @throws ServletException
+     * @throws IOException 
+     */
      @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response) 
 
         throws ServletException, IOException {
         process(request, response);
     }
+    
+    /**
+     * Method for when a user request something with the POST HTTP method,
+     * it directs to the process method
+     * 
+     * @param request
+     * @param response
+     * @throws ServletException
+     * @throws IOException 
+     */
     @Override
     protected void doPost(HttpServletRequest request, HttpServletResponse response) 
 
@@ -39,6 +65,15 @@ public class RegisterServlet extends HttpServlet{
         process(request, response);
     }
     
+    /**
+     * Method to create the response for the user actions, as can be clicking a 
+     * button
+     * 
+     * @param request
+     * @param response
+     * @throws ServletException
+     * @throws IOException 
+     */
     public void process(HttpServletRequest request, HttpServletResponse response) 
 
         throws ServletException, IOException {
